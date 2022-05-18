@@ -23,11 +23,11 @@ imagem do esquema de arquitetura
 
 A software design pattern is not about solving specific UI/UX problems (as it could look from first sight by noticing the word design), it is more about the code structure which is like a blueprint to solve a particular object-oriented design problem, issue in your code. By applying these patterns, you can speed up the development process, write code that is more flexible, reusable. 
 
-* [Factory]()
+* [Factory](https://github.com/JessicaLBarbosa/clean-node-api/wiki/Design-Patterns:-Factory)
 * [Adapter](https://github.com/JessicaLBarbosa/clean-node-api/wiki/Design-Patterns:-Adapters)
-* [Composite]()
-* [Decorator]()
-* [Builder]()
+* [Composite](https://github.com/JessicaLBarbosa/clean-node-api/wiki/Design-Patterns:-Composite)
+* [Decorator](https://github.com/JessicaLBarbosa/clean-node-api/wiki/Design-Patterns:-Decorator)
+* [Builder](https://github.com/JessicaLBarbosa/clean-node-api/wiki/Design-Patterns:-Builder)
 
 # Bibliotecas e Ferramentas
 * [Git]()
