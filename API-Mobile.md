@@ -12,10 +12,11 @@ sistema de pastas definido
 imagem do esquema de arquitetura
 
 # Principios, Metodologias e Designs
-- [TDD]()
-- [Clean Architecture]()
-- [Clean Code]()
-- [SOLID]()
+- TDD
+- Clean Architecture
+- Clean Code
+- SOLID
+- Conventional Commits
 - ...
 
 # Design Patterns
