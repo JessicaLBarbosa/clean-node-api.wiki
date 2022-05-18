@@ -19,7 +19,10 @@ imagem do esquema de arquitetura
 - ...
 
 # Design Patterns
-> descrição de design patterns
+> A design pattern names, abstracts, and identifies the key aspects of a common design structure that make it useful for creating a reusable object-oriented design.
+
+A software design pattern is not about solving specific UI/UX problems (as it could look from first sight by noticing the word design), it is more about the code structure which is like a blueprint to solve a particular object-oriented design problem, issue in your code. By applying these patterns, you can speed up the development process, write code that is more flexible, reusable. 
+
 * [Factory]()
 * [Adapter](https://github.com/JessicaLBarbosa/clean-node-api/wiki/Design-Patterns:-Adapters)
 * [Composite]()
