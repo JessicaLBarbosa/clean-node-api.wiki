@@ -20,32 +20,27 @@ imagem do esquema de arquitetura
 
 # Design Patterns
 > descrição de design patterns
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
-* Factory
-* Adapter
-* Composite
-* Decorator
-* Proxy
-* Dependency Injection
-* Abstract Server
-* Composition Root
-* Builder
-* Singleton
+* [Factory]()
+* [Adapter]()
+* [Composite]()
+* [Decorator]()
+* [Builder]()
 
 # Bibliotecas e Ferramentas
-
+* [Git]()
 
 # Getting Started
+como iniciar o projeto na máquina
 
 # How to Use
+como utilizar
 
 # Links
+[Repositório do Git]()
 
 # Versioning
+versão atual
 
 # Developers
+- Dev 1
+- Dev 2
