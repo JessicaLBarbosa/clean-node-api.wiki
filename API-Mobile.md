@@ -21,7 +21,7 @@ imagem do esquema de arquitetura
 # Design Patterns
 > descrição de design patterns
 * [Factory]()
-* [Adapter]()
+* [Adapter](https://github.com/JessicaLBarbosa/clean-node-api/wiki/Design-Patterns:-Adapters)
 * [Composite]()
 * [Decorator]()
 * [Builder]()
