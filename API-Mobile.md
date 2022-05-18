@@ -1,5 +1,5 @@
 
-![UNISUAM LOGO](https://seeklogo.com/images/U/unisuam-logo-F9DC14A346-seeklogo.com.png)
+Logo
 
 # TITLE
 > descrição do projeto
